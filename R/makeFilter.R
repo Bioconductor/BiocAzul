@@ -10,7 +10,7 @@
             list(
                 list(is = e2)
             ),
-            .Names = e1
+            names = e1
         )
     }
 }
@@ -47,10 +47,10 @@
             list(
                 structure(
                     list(e2),
-                    .Names = type
+                    names = type
                 )
             ),
-            .Names = e1
+            names = e1
         )
     }
 }
@@ -63,7 +63,7 @@
             list(
                 list(contains = e2)
             ),
-            .Names = e1
+            names = e1
         )
     }
 }
